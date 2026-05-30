@@ -1,0 +1,20 @@
+stages:
+  preprocess:
+    cmd: python src/preprocess.py data/Reddit_Data.csv data/processed_Reddit_Data.csv
+    deps:
+      - src/preprocess.py
+      - data/Reddit_Data.csv
+    outs:
+      - data/processed_Reddit_Data.csv
+
+  train:
+    cmd: python src/train.py
+    deps:
+      - src/train.py
+      - data/processed_Reddit_Data.csv
+    params:
+      - train.max_features
+      - train.test_size
+      - train.random_state
+    outs:
+      - models/sentiment_model.pkl

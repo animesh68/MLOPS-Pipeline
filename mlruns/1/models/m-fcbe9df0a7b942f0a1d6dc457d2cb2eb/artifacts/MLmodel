@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Animesh/Desktop/MLops/extension/mlruns/1/models/m-fcbe9df0a7b942f0a1d6dc457d2cb2eb/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-fcbe9df0a7b942f0a1d6dc457d2cb2eb
+model_size_bytes: 303739
+model_uuid: m-fcbe9df0a7b942f0a1d6dc457d2cb2eb
+prompts: null
+run_id: 425f7e9105914f3dbefa08da5b8807fa
+utc_time_created: '2026-05-30 13:24:34.221805'
