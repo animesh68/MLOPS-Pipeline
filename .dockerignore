@@ -1,0 +1,16 @@
+.git
+.dvc
+.dvcignore
+dvc.yaml
+dvc.lock
+mlruns
+mlflow.db
+notebooks
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.pyd
+.DS_Store
+.venv
+venv
+env

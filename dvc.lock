@@ -1,0 +1,19 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: python src/preprocess.py data/Reddit_Data.csv 
+      data/processed_Reddit_Data.csv
+    deps:
+    - path: data/Reddit_Data.csv
+      hash: md5
+      md5: 38ee083169162dbac0cb07c80ac0f04e
+      size: 6888934
+    - path: src/preprocess.py
+      hash: md5
+      md5: 34d8ccaf16242cb4fe220855c5f4c22c
+      size: 1386
+    outs:
+    - path: data/processed_Reddit_Data.csv
+      hash: md5
+      md5: fb795746bd3f0064f92ef3e39a83934f
+      size: 6851831
